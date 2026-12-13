@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Polite, stdlib-only HTTP client for scrapers: per-host rate limits, retries, robots.txt, conditional-GET cache."
 readme = "README.md"
 license = {text = "MIT"}
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 classifiers = [
   "License :: OSI Approved :: MIT License",
   "Programming Language :: Python :: 3",

@@ -12,7 +12,7 @@ It wraps `urllib` and adds the things a well-behaved collector needs:
 - **Size cap** and gzip/deflate decompression.
 - **`FixtureHttp`** test double that serves recorded responses, so scrapers can be tested offline.
 
-Standard library only. Python 3.9+.
+Standard library only. Python 3.10+.
 
 ## Install
 
